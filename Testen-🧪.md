@@ -5,4 +5,4 @@ Ik heb samen met Suus naar de code gekeken. We zijn de checks af gegaan. We hebb
 # Code review week 2
 <img width="1178" alt="Scherm­afbeelding 2023-09-15 om 14 45 17" src="https://github.com/Maaike0904/your-tribe-for-life-profile-card/assets/112861144/95593f51-8701-4584-9cb8-a3e366148edb">
 Ik heb in week 2 samen met Marwa een code review gedaan. Ze heeft mijn code gedownload en gerund. Dit werkte, en andersom ook.
-Ze heeft een [issue](https://github.com/Maaike0904/your-tribe-for-life-profile-card/issues/1) bij mij ingeschoten dat ik ook globale CSS kan gebruiken.
+Ze heeft een (issue)[https://github.com/Maaike0904/your-tribe-for-life-profile-card/issues/1] bij mij ingeschoten over de structuur van mijn code, namelijk dat ik ook globale CSS kan gebruiken.

@@ -1,0 +1,1 @@
+Voor het integreren heb ik [Vercel](https://vercel.com/) gebruikt. Bekijk mijn live site hier: 

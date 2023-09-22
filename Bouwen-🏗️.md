@@ -1,4 +1,4 @@
-## Installeren Svelte en Prismic.io
+## Installeren Svelte en Prismic
 Voordat we waren begonnen in de code heb ik samen met Marwa en Nazneen (filmpjes)[https://www.youtube.com/watch?v=IIsvqQ_LLwM&t=29s&ab_channel=Prismic] bekeken die gingen over de combinatie van prismic en de slicemachine. Hierdoor kregen we een iets beter beeld van wat het precies inhield en wat je er uiteindelijk me kan.
 
 Ik heb de documentatie van (Sveltekit)[https://kit.svelte.dev/] gebruikt om Svelte in mijn terminal te installeren. 
